@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteBase /verontrade/
+
+# ===== Admin Section =====
+# http://localhost/verontrade/admin/dashboard → admin/adminpages/dashboard.php
+# http://localhost/verontrade/admin/settings  → admin/adminpages/settings.php
+RewriteRule ^admin/([a-zA-Z0-9_-]+)$ admin/adminpages/$1.php [L]
+
+# Admin root → admin/index.php
+RewriteRule ^admin/?$ admin/index.php [L]
+
+# ===== Default Site =====
+# http://localhost/verontrade/ → index.php
+RewriteRule ^$ index.php [L]

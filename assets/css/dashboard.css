@@ -1,0 +1,326 @@
+    .btn-gold-text {
+    color: #d4af37;   /* Gold text */
+    background-color: transparent; 
+    border: 1px solid #d4af37; /* optional border */
+    }
+    
+    .btn-gold-text:hover {
+        color: #fff; 
+        background-color: #d4af37; /* hover pe gold background */
+        border-color: #d4af37;
+    }
+
+     .navbar-nav .nav-link {
+        color: white !important;  /* sabhi li ke links white ho jayenge */
+    }
+
+    .navbar-nav .nav-link:hover {
+        color: #ffc107 !important; /* hover pe yellow ho jayega (Bootstrap warning color) */
+    }
+   .service-thumb {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    max-width: 100%;
+    }
+
+    /* Main Image (Image 1) */
+    .service-thumb__image {
+        max-width: 99%;
+      border-radius: 12px;
+      position: relative;
+      z-index: 1;
+      display: block;
+      margin: 0 auto;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    /* Background Shape (Image 2) */
+    .service-thumb__shape {
+        position: absolute;
+      top: -2px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 0;
+      max-width: 100%;
+      opacity: 0.8;
+    }
+
+
+        /* FAQ Section */
+      body {
+      background: url("image1.png") no-repeat center center/cover;
+      /* background:brown; */
+      font-family: Arial, sans-serif;
+      color: #ccc;
+    }
+
+    .section-heading__title {
+      font-weight: 700;
+    }
+
+    /* Accordion */
+    .accordion-button::after {
+      display: none;
+    }
+    .accordion-button .faq-icon {
+      transition: transform 0.3s ease;
+      margin-right: 10px;
+      color: #ffc107;
+    }
+    .accordion-button.collapsed .faq-icon {
+      transform: rotate(0deg);
+    }
+    .accordion-button:not(.collapsed) .faq-icon {
+      transform: rotate(90deg);
+    }
+
+    /* Right Section */
+    .faq-right {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+    }
+
+    .service_shape {
+      position: absolute;
+      top: -2px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 0;
+      max-width: 100%;
+      opacity: 0.8;
+    }
+
+    .service_image {
+      max-width: 99%;
+      border-radius: 12px;
+      position: relative;
+      z-index: 1;
+      display: block;
+      margin: 0 auto;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    /* Content Left Side */
+    .faq-content {
+      position: absolute;
+      top: 73%;
+      left: -2%;          
+        transform: translateY(-50%);
+      /* background: rgba(0, 0, 0, 0.1); */
+      border-radius: 10px;
+      padding: 20px 25px;
+      max-width: 250px;   
+      text-align: left;
+      z-index: 2;
+    }
+
+    .btn--base {
+      background: #ffc107;
+      color: #000;
+      font-weight: 600;
+      border-radius: 8px;
+      padding: 8px 20px;
+      display: inline-block;
+    }
+    .btn--base:hover {
+      background: #e0a800;
+      color: #fff;
+    }
+
+
+
+    /* sells gold */
+
+    .insights-section {
+      padding: 70px 0;
+    }
+    .insights-section h2 {
+      font-weight: 700;
+    }
+    .card {
+      background-color: #1a1d23;
+      border: none;
+      border-radius: 15px;
+      color: #fff;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card img {
+      border-radius: 12px 12px 0 0;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-title {
+      font-weight: 700;
+    }
+    .btn-read {
+      color: #ffc107;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .partners {
+      margin-top: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      opacity: 0.8;
+    }
+    .partners img {
+      height: 35px;
+      filter: grayscale(100%);
+      transition: filter 0.3s ease;
+    }
+    .partners img:hover {
+      filter: grayscale(0%);
+    }
+    /* scroll baar  */    
+    .testimonial-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .testimonial-section h2 span {
+      color: #f6a800;
+    }
+    .testimonial-card {
+      background: #11141d;
+      border-radius: 12px;
+      padding: 30px;
+      margin: 15px;
+      color: #ddd;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+    .testimonial-card p {
+      font-style: italic;
+    }
+    .testimonial-card h5 {
+      margin-top: 15px;
+      color: #f6a800;
+    }
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-color: #f6a800;
+      border-radius: 50%;
+      padding: 15px;
+    }
+
+    /* Newsletter Section */
+    .newsletter {
+      background: url('https://img.freepik.com/premium-photo/gold-bars-dark-background_994023-13995.jpg') no-repeat center center/cover;
+      border-radius: 12px;
+      padding: 100px 30px;
+      text-align: center;
+      margin: 20px auto;
+      max-width:90%;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+    }
+    .newsletter h2 {
+      font-size: 36px;
+      font-weight: 700;
+    }
+    .newsletter h2 span {
+      color: #f6a800;
+    }
+    .newsletter p {
+      margin: 15px 0 30px;
+      color: #ccc;
+    }
+    .newsletter input {
+      padding: 12px;
+      border-radius: 25px 0 0 25px;
+      border: none;
+      outline: none;
+      width: 60%;
+    }
+    .newsletter button {
+      padding: 12px 25px;
+      border-radius: 0 25px 25px 0;
+      border: none;
+      background: #f6a800;
+      color: #000;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .newsletter button:hover {
+      background: #e69500;
+    }
+
+    /* Footer */
+    footer {
+      background: #11141d;
+      padding: 60px 20px 20px;
+      margin-top: 30px;
+        color: #fff;
+
+    }
+    footer .footer-logo {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    footer .footer-logo img {
+      width: 40px;
+      margin-right: 10px;
+    }
+    footer .footer-social a {
+      color: #f6a800;
+      margin-right: 10px;
+      font-size: 20px;
+    }
+    footer h5 {
+      color: #f6a800;
+      margin-bottom: 15px;
+    }
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+    footer ul li {
+      margin-bottom: 8px;
+    }
+    footer ul li a {
+      text-decoration: none;
+      color: #ccc;
+      transition: 0.3s;
+    }
+    footer ul li a:hover {
+      color: #f6a800;
+    }
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      border-top: 1px solid #333;
+      padding-top: 15px;
+      color: #aaa;
+    }
+    .footer-bottom a {
+      color: #f6a800;
+      text-decoration: none;
+    }
+    .accordion-button::after {
+      display: none !important;
+    }
+
+    /* custom + sign */
+    .accordion-button::before {
+      content: "+";
+      font-weight: bold;
+      margin-right: 10px;
+      color: #ffc107; /* gold color */
+      font-size: 18px;
+      
+    }
+
+    .accordion-button:not(.collapsed)::before {
+      content: "-";
+      color: #e0a800;
+    }
+
+    

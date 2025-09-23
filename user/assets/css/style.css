@@ -1,0 +1,190 @@
+
+ body {
+      /*background: url('../images/67502395c6e191733305237.png') no-repeat center center fixed;*/
+      /*background-size: cover;*/
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+ /* ********************** Scroll Bar ***************************** */
+/* Container styles */
+.scrolling-text-container {
+  background-color: gold;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Inner container styles */
+.scrolling-text-inner {
+  display: flex;
+  white-space: nowrap;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 0;
+}
+
+/* Text styles */
+.scrolling-text {
+  display: flex;
+}
+
+.scrolling-text-item {
+  padding: 0 30px;
+}
+
+/* Apply the animation to the text items */
+.scrolling-text-inner > div {
+  animation: var(--direction) var(--marquee-speed) linear infinite;
+}
+
+/* Pause the animation when a user hovers over it */
+.scrolling-text-container:hover .scrolling-text-inner > div {
+  animation-play-state: paused;
+}
+
+/* Setting the Animation using Keyframes */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+/* ************************* SideBar ******************************** */
+.sidebar {
+     background: rgba(255, 255, 255, 0.2); 
+  height: 100%;
+  width: 20%;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  transition: 0.3s ease;
+  padding-top: 60px;
+  border-right: 1px solid #010810;
+  color: white;
+}
+
+#main {
+  position: absolute;
+  right: 0;
+  padding: 20px;
+  width: 80%;
+}
+
+#sidebarToggle {
+  display: none;
+}
+
+#closebtn {
+  display: none;
+}
+.sidebar a.active {
+    background-color: rgb(224, 192, 10);
+    color: white;
+}
+
+@media (max-width: 780px) {
+  #closebtn {
+    display: block;
+  }
+
+  .sidebar {
+    background: black; 
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    transition: 0.3s ease;
+    padding-top: 60px;
+
+  }
+
+  #main {
+    position: unset;
+
+    padding: 20px;
+    width: 100vw;
+  }
+
+  #sidebarToggle {
+    display: block;
+  }
+}
+
+.sidebar a {
+  padding: 12px 24px;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: gold;
+}
+
+.sidebar .closebtn {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 30px;
+}
+
+.openbtn {
+  font-size: 24px;
+  background-color: transparent;
+  color: #111;
+  padding: 10px 15px;
+  border: none;
+}
+
+/* **************************** Input with icon ******************************** */
+ .input-container {
+      position: relative;
+     
+      width: 20vw;
+       min-width: 200px;
+    }
+
+    .input-container i {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .input-container input {
+        color: black;
+      width: 100%;
+      padding: 10px 10px 10px 35px; 
+      border-radius: 10px;
+        border: 2px solid gold;
+    }
+    .input-container input:focus {
+  outline: none;
+  border: 2px solid gold; 
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 476px) {
+ .input-container {
+    display:none ;
+  }
+}
+/* ********************************* Dashboard Container ******************************************** */
