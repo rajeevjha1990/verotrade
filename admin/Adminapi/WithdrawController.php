@@ -105,7 +105,7 @@ class WithdrawController extends BaseController
                         $trxId = $userid . "_" . strtoupper(uniqid() . mt_rand(1000, 9999));
                         $data = [
                             'userid'       => $userid,
-                            'amount'       => $requsd,
+                            'amount'       => 0,//$requsd,
                             'post_balance' => $newBalance,
                             'trx_type'     => "-",
                             'trx'          => $trxId,

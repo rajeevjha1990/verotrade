@@ -62,7 +62,7 @@ public function walletupdate()
              }
           $data=array(
               'wallet_user'      => $userId,
-              'wallet_amount'       => $amount,
+              'wallet_amount'       =>0, //$amount,
               'wallet_type'         => $type,
               'wallet_payment_mode' => $payment_mode,
               'wallet_remark'       => $remark,
@@ -163,7 +163,7 @@ public function updateDepositStatus()
                 // Insert wallet transaction
                 $data = [
                     'userid'       => $userid,
-                    'amount'       => $requsd,
+                    'amount'       =>0, //$requsd,
                     'post_balance' => $newBalance,
                     'trx_type'     => "+",
                     'trx'          => $trxId,

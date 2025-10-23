@@ -294,7 +294,6 @@ public function mark_notification_read()
 
     if($notifId){
         $result = $this->msgModel->markNotificationRead($notifId);
-        // सिर्फ JSON return करें, कोई भी echo या print ना हो
         echo json_encode(['success' => $result ? true : false]);
     } else {
         echo json_encode(['success' => false]);
